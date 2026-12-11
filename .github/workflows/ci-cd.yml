@@ -69,5 +69,5 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/${{ github.repository }}:latest
-            ghcr.io/${{ github.repository }}:sha-${{ github.sha }}
+            ghcr.io/viktoriaKarepova/devops-kt3:latest
+            ghcr.io/viktoriaKarepova/devops-kt3:sha-${{ github.sha }}
