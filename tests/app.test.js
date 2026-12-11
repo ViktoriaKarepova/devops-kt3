@@ -4,7 +4,7 @@ const app = require('../index');
 describe('Маршруты приложения', () => {
   test('GET / возвращает KT3 App', async () => {
     const res = await request(app).get('/');
-    expect(res.text).toBe('KT3 App');
+    expect(res.text).toBe('WRONG');
   });
 
   test('GET /health возвращает status ok', async () => {
